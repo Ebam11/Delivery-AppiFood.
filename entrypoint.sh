@@ -58,3 +58,4 @@ php artisan storage:link --force 2>/dev/null || php artisan storage:link 2>/dev/
 # ── Iniciar Apache INMEDIATAMENTE (Railway ve que responde y no lo mata) ──
 echo "Iniciando Apache..."
 exec apache2-foreground
+
